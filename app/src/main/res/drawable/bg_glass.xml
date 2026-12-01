@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static gradient backdrop: costs almost nothing to draw -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="#0B3A4A"
+                android:startColor="#0E1330"
+                android:centerColor="#2A1A4D" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.12"
+                android:centerY="0.05"
+                android:endColor="#003B82F6"
+                android:gradientRadius="70%"
+                android:startColor="#553B82F6"
+                android:type="radial" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.9"
+                android:centerY="0.95"
+                android:endColor="#00B794F6"
+                android:gradientRadius="60%"
+                android:startColor="#44B794F6"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>
