@@ -1,5 +1,5 @@
 # Tint
-
+![Tint logo](Tint-banner.jpeg)
 A lightweight, glass-style media player for old and low-power Android TVs. Built for a 2-core TV running Android 5.1, where modern streaming apps no longer work.
 
 ## How it was made
